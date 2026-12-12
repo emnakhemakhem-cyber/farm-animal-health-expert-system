@@ -1,0 +1,53 @@
+FARM ANIMAL HEALTH EXPERT SYSTEM
+TEST QUERIES AND EXPECTED OUTPUTS
+
+Query 1:
+?- animal_type(mabrouka, goat).
+Output:
+true.
+
+Query 2:
+?- has_symptom(zehi, lameness).
+Output:
+true.
+
+Query 3:
+?- has_symptom(mabrouka, Symptom).
+Output:
+Symptom = coughing ;
+Symptom = fever ;
+Symptom = loss_of_appetite ;
+Symptom = difficulty_breathing ;
+Symptom = diarrhea.
+
+Query 4:
+?- possible_condition(zehi, Condition).
+Output:
+Condition = parasitic_infestation ;
+Condition = skin_condition ;
+Condition = hoof_related_problem.
+
+Query 5:
+?- animal_type(Animal, goat).
+Output:
+Animal = mabrouka.
+
+Query 6:
+?- connected(mabrouka, farm).
+Output:
+true.
+
+Query 7:
+?- no_cough(zehi).
+Output:
+true.
+
+Query 8:
+?- animal_type(mabrouka, sheep).
+Output:
+false.
+
+Query 9:
+?- connected(zehi, farm).
+Output:
+true.
